@@ -1,0 +1,17 @@
+{
+    "session_id": "20260619_205604",
+    "created_at": "2026-06-19 20:56:04",
+    "trigger_input": "Auto-triggered fallback",
+    "history": [
+        {
+            "tick_index": 1,
+            "agent": "system_monitor",
+            "timestamp": "2026-06-19 20:56:04",
+            "trajectory": [],
+            "decision": "COMPLETE",
+            "next_agent": null,
+            "handoff_message": null,
+            "user_output": "Hệ thống vừa phục hồi từ sự cố mất file State."
+        }
+    ]
+}
